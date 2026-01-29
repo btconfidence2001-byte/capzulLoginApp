@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "poppins", sans-serif;
+}
+
+body{
+    background-color: #0F70DA;
+}
+
+#container{
+    max-width: 1000px;
+    margin: 5rem auto;
+    background: linear-gradient(90deg, #0278f9 50%, #fff 50%);
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding-block: 1rem;
+    justify-content: space-between;
+}
+
+.formImg{
+    /* border: 2px solid; */
+    /* flex: 1;*/    /*how does flex work? */
+    width: 45%;
+    color: #FFF;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.formImg > h1{
+    text-align: center;
+    font-size: 18px;
+    width: 370px;
+    font-weight: 500;
+}
+
+.formImg > img{
+    width: 50%;
+}
+.formWrapper{
+    /* border: 2px solid; */
+    width: 45%;
+    margin: auto;
+}
+
+.formTitle{
+    margin-block: 1rem;
+}
+
+.formTitle > h2{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.formTitle > p{
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* form{
+    border: 2px solid blue;
+} */
+
+.formInputWrapper{
+    /* border-top: 2px solid; */
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 0.7rem;
+}
+
+.inputCard{
+    width: 50%;
+}
+
+.innerInputCard{
+    border-radius: 5px;
+    border: 2px solid #d1d1d1;
+    display: flex;
+    padding-inline: 10px;
+    gap: 10px;
+    align-items: center;
+}
+
+.innerInputCard > input{
+    width: 100%;
+    outline: none;
+    padding: 0.25rem 0;
+    border-radius: 5px;
+    border: 2px solid #d1d1d1;
+}
+
+.pwdLink{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.pwdlink > a {
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+form > p > a {
+    text-decoration: none;
+    color: #007aff;
+}
+
+.btnGroup{
+    display: flex;
+    gap: 2rem;
+    margin-block: 1.5rem;
+}
+
+.btnGroup > button{
+    flex: 1;
+    border: none;
+    padding: 2rem 1rem;
+    border-radius: 5px;
+    color: #fff;
+}
+
+btnGroup > button:nth-child(1){
+    background-color: #007aff;
+}
+
+.btnGroup > button:nth-child(2){
+    background-color: #2d3748;
+}
